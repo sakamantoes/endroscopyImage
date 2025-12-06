@@ -1,0 +1,25 @@
+{
+  "total_predictions": 2,
+  "today_predictions": 2,
+  "last_reset_date": "2025-12-06",
+  "predictions_by_class": {
+    "polyps": 1,
+    "advanced_gastric_cancer": 1
+  },
+  "recent_predictions": [
+    {
+      "timestamp": "2025-12-06T18:28:02.751394",
+      "pathology": "advanced_gastric_cancer",
+      "confidence": 0.1394923270352061,
+      "request_id": "20251206_182802_749270",
+      "is_sample": false
+    },
+    {
+      "timestamp": "2025-12-06T17:15:38.918804",
+      "pathology": "polyps",
+      "confidence": 0.23039806192032877,
+      "request_id": "20251206_171538_916591",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,2297 @@
+{
+  "metadata": {
+    "name": "Upper Endoscopy Medical Imaging Dataset (UEMID)",
+    "version": "1.0.0",
+    "created_date": "2025-12-06T15:59:09.418899",
+    "num_images": 1000,
+    "num_classes": 10,
+    "institutions": [
+      "University Medical Center",
+      "City General Hospital",
+      "Metropolitan Gastro Clinic",
+      "Research Institute of Gastroenterology"
+    ],
+    "annotators": [
+      {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      }
+    ],
+    "license": "For research use only",
+    "citation": "Please cite: UEMID v1.0"
+  },
+  "classes": [
+    "normal",
+    "esophagitis",
+    "gastric_ulcer",
+    "duodenal_ulcer",
+    "barretts_esophagus",
+    "early_gastric_cancer",
+    "advanced_gastric_cancer",
+    "polyps",
+    "erosions",
+    "varices"
+  ],
+  "class_details": {
+    "normal": {
+      "description": "Normal gastrointestinal mucosa",
+      "prevalence": 0.35,
+      "severity": "none"
+    },
+    "esophagitis": {
+      "description": "Inflammation of esophageal lining",
+      "prevalence": 0.15,
+      "severity": "mild"
+    },
+    "gastric_ulcer": {
+      "description": "Ulcer in gastric mucosa",
+      "prevalence": 0.1,
+      "severity": "moderate"
+    },
+    "duodenal_ulcer": {
+      "description": "Ulcer in duodenal mucosa",
+      "prevalence": 0.08,
+      "severity": "moderate"
+    },
+    "barretts_esophagus": {
+      "description": "Metaplastic change in esophageal epithelium",
+      "prevalence": 0.05,
+      "severity": "moderate"
+    },
+    "early_gastric_cancer": {
+      "description": "Early stage gastric carcinoma",
+      "prevalence": 0.04,
+      "severity": "severe"
+    },
+    "advanced_gastric_cancer": {
+      "description": "Advanced gastric carcinoma",
+      "prevalence": 0.03,
+      "severity": "severe"
+    },
+    "polyps": {
+      "description": "Mucosal polyps",
+      "prevalence": 0.07,
+      "severity": "mild"
+    },
+    "erosions": {
+      "description": "Superficial mucosal erosions",
+      "prevalence": 0.08,
+      "severity": "mild"
+    },
+    "varices": {
+      "description": "Dilated submucosal veins",
+      "prevalence": 0.05,
+      "severity": "moderate"
+    }
+  },
+  "images": [
+    {
+      "id": "END_00000",
+      "filename": "endoscopy_00000.jpg",
+      "pathology": "early_gastric_cancer",
+      "patient_info": {
+        "id": "PAT57333",
+        "age": 80,
+        "gender": "Female",
+        "risk_factors": [
+          "alcohol",
+          "NSAID_use",
+          "H_pylori"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-10-14T15:59:09.419735",
+      "bounding_box": {
+        "x": 220,
+        "y": 209,
+        "width": 162,
+        "height": 132,
+        "confidence": 0.927
+      },
+      "clinical_notes": "Type IV early gastric cancer.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2023-07-21T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.95,
+        "contrast": 0.73,
+        "artifacts": "none"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00001",
+      "filename": "endoscopy_00001.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT61360",
+        "age": 37,
+        "gender": "Male",
+        "risk_factors": [
+          "NSAID_use",
+          "alcohol",
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-07-01T15:59:09.420152",
+      "bounding_box": {
+        "x": 693,
+        "y": 219,
+        "width": 42,
+        "height": 48,
+        "confidence": 0.956
+      },
+      "clinical_notes": "Los Angeles Grade 2 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-03-13T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.92,
+        "brightness": 0.68,
+        "contrast": 0.72,
+        "artifacts": "none"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00002",
+      "filename": "endoscopy_00002.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT92454",
+        "age": 28,
+        "gender": "Male",
+        "risk_factors": [
+          "GERD",
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-02-24T15:59:09.420478",
+      "bounding_box": null,
+      "clinical_notes": "No abnormalities detected.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-05-05T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.94,
+        "brightness": 0.7,
+        "contrast": 0.71,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00003",
+      "filename": "endoscopy_00003.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT80335",
+        "age": 63,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-10-27T15:59:09.420677",
+      "bounding_box": {
+        "x": 520,
+        "y": 456,
+        "width": 127,
+        "height": 91,
+        "confidence": 0.944
+      },
+      "clinical_notes": "Clean-based ulcer in gastric fundus.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-10-04T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.97,
+        "brightness": 0.84,
+        "contrast": 0.95,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00004",
+      "filename": "endoscopy_00004.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT66377",
+        "age": 84,
+        "gender": "Female",
+        "risk_factors": [
+          "smoking",
+          "H_pylori",
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-07-24T15:59:09.420834",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-06-07T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Standard",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.95,
+        "brightness": 0.71,
+        "contrast": 0.71,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00005",
+      "filename": "endoscopy_00005.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT55802",
+        "age": 81,
+        "gender": "Female",
+        "risk_factors": [
+          "GERD",
+          "family_history",
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-08-23T15:59:09.420945",
+      "bounding_box": {
+        "x": 148,
+        "y": 426,
+        "width": 43,
+        "height": 57,
+        "confidence": 0.92
+      },
+      "clinical_notes": "Linear erosions with exudate.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-04-13T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.88,
+        "brightness": 0.74,
+        "contrast": 0.94,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00006",
+      "filename": "endoscopy_00006.jpg",
+      "pathology": "early_gastric_cancer",
+      "patient_info": {
+        "id": "PAT33829",
+        "age": 32,
+        "gender": "Male",
+        "risk_factors": [
+          "GERD",
+          "NSAID_use",
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-04-13T15:59:09.421064",
+      "bounding_box": {
+        "x": 653,
+        "y": 485,
+        "width": 182,
+        "height": 138,
+        "confidence": 0.904
+      },
+      "clinical_notes": "Early cancer confined to mucosa.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-09-11T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.72,
+        "brightness": 0.66,
+        "contrast": 0.75,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00007",
+      "filename": "endoscopy_00007.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT48833",
+        "age": 22,
+        "gender": "Male",
+        "risk_factors": [
+          "H_pylori",
+          "GERD",
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-01-29T15:59:09.421178",
+      "bounding_box": {
+        "x": 166,
+        "y": 464,
+        "width": 45,
+        "height": 113,
+        "confidence": 0.859
+      },
+      "clinical_notes": "Erosions in body.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-08-16T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.96,
+        "brightness": 0.9,
+        "contrast": 0.82,
+        "artifacts": "minimal"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00008",
+      "filename": "endoscopy_00008.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT69434",
+        "age": 72,
+        "gender": "Male",
+        "risk_factors": [
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-05-13T15:59:09.421308",
+      "bounding_box": {
+        "x": 494,
+        "y": 254,
+        "width": 62,
+        "height": 67,
+        "confidence": 0.918
+      },
+      "clinical_notes": "Erosions in body.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2022-01-18T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.85,
+        "brightness": 0.62,
+        "contrast": 0.69,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00009",
+      "filename": "endoscopy_00009.jpg",
+      "pathology": "barretts_esophagus",
+      "patient_info": {
+        "id": "PAT63500",
+        "age": 49,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-03-02T15:59:09.421420",
+      "bounding_box": {
+        "x": 691,
+        "y": 143,
+        "width": 64,
+        "height": 50,
+        "confidence": 0.92
+      },
+      "clinical_notes": "Circumferential Barrett's segment.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-09-28T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.81,
+        "brightness": 0.75,
+        "contrast": 0.86,
+        "artifacts": "minimal"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00010",
+      "filename": "endoscopy_00010.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT67363",
+        "age": 85,
+        "gender": "Female",
+        "risk_factors": [
+          "smoking"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-02-18T15:59:09.421528",
+      "bounding_box": {
+        "x": 453,
+        "y": 409,
+        "width": 140,
+        "height": 83,
+        "confidence": 0.969
+      },
+      "clinical_notes": "Clean-based ulcer in gastric fundus.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-05-10T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.99,
+        "brightness": 0.83,
+        "contrast": 0.68,
+        "artifacts": "minimal"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00011",
+      "filename": "endoscopy_00011.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT19280",
+        "age": 72,
+        "gender": "Female",
+        "risk_factors": [
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-03-03T15:59:09.421642",
+      "bounding_box": null,
+      "clinical_notes": "Normal mucosal appearance throughout.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-09-02T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.77,
+        "brightness": 0.88,
+        "contrast": 0.93,
+        "artifacts": "minimal"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00012",
+      "filename": "endoscopy_00012.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT39676",
+        "age": 77,
+        "gender": "Male",
+        "risk_factors": [
+          "GERD",
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-09-19T15:59:09.421736",
+      "bounding_box": {
+        "x": 468,
+        "y": 491,
+        "width": 100,
+        "height": 92,
+        "confidence": 0.879
+      },
+      "clinical_notes": "Forrest Class IIa ulcer.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-10-26T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.93,
+        "brightness": 0.86,
+        "contrast": 0.77,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00013",
+      "filename": "endoscopy_00013.jpg",
+      "pathology": "duodenal_ulcer",
+      "patient_info": {
+        "id": "PAT53511",
+        "age": 24,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-04-07T15:59:09.421850",
+      "bounding_box": {
+        "x": 301,
+        "y": 474,
+        "width": 89,
+        "height": 98,
+        "confidence": 0.974
+      },
+      "clinical_notes": "Ulcer with surrounding edema.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-12-14T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.73,
+        "brightness": 0.62,
+        "contrast": 0.95,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00014",
+      "filename": "endoscopy_00014.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT89974",
+        "age": 54,
+        "gender": "Female",
+        "risk_factors": [
+          "family_history",
+          "GERD",
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-01-29T15:59:09.421984",
+      "bounding_box": {
+        "x": 580,
+        "y": 411,
+        "width": 107,
+        "height": 103,
+        "confidence": 0.886
+      },
+      "clinical_notes": "Clean-based ulcer in gastric esophagus.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-12-05T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.9,
+        "contrast": 0.79,
+        "artifacts": "minimal"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00015",
+      "filename": "endoscopy_00015.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT69408",
+        "age": 64,
+        "gender": "Male",
+        "risk_factors": [
+          "smoking",
+          "GERD",
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-09-21T15:59:09.422114",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2022-07-29T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.73,
+        "brightness": 0.91,
+        "contrast": 0.94,
+        "artifacts": "none"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00016",
+      "filename": "endoscopy_00016.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT82941",
+        "age": 53,
+        "gender": "Female",
+        "risk_factors": [
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-09-08T15:59:09.422206",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-04-01T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.74,
+        "brightness": 0.77,
+        "contrast": 0.8,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00017",
+      "filename": "endoscopy_00017.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT79171",
+        "age": 50,
+        "gender": "Male",
+        "risk_factors": [
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-02-26T15:59:09.422297",
+      "bounding_box": {
+        "x": 305,
+        "y": 199,
+        "width": 74,
+        "height": 68,
+        "confidence": 0.955
+      },
+      "clinical_notes": "Pedunculated polyp.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-02-16T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.92,
+        "brightness": 0.63,
+        "contrast": 0.87,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00018",
+      "filename": "endoscopy_00018.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT92572",
+        "age": 71,
+        "gender": "Female",
+        "risk_factors": [
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2024-12-18T15:59:09.422403",
+      "bounding_box": {
+        "x": 606,
+        "y": 486,
+        "width": 85,
+        "height": 45,
+        "confidence": 0.96
+      },
+      "clinical_notes": "Erythematous mucosa in distal esophagus.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-03-18T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.77,
+        "contrast": 0.72,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00019",
+      "filename": "endoscopy_00019.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT27452",
+        "age": 39,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-04-06T15:59:09.422508",
+      "bounding_box": {
+        "x": 282,
+        "y": 359,
+        "width": 110,
+        "height": 90,
+        "confidence": 0.912
+      },
+      "clinical_notes": "Multiple superficial erosions.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-11-01T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.73,
+        "brightness": 0.84,
+        "contrast": 0.67,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00020",
+      "filename": "endoscopy_00020.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT75633",
+        "age": 32,
+        "gender": "Female",
+        "risk_factors": [
+          "alcohol",
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-10-17T15:59:09.422615",
+      "bounding_box": null,
+      "clinical_notes": "Normal mucosal appearance throughout.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2022-05-24T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.71,
+        "brightness": 0.67,
+        "contrast": 0.85,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00021",
+      "filename": "endoscopy_00021.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT92623",
+        "age": 34,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-09-28T15:59:09.422711",
+      "bounding_box": {
+        "x": 685,
+        "y": 289,
+        "width": 104,
+        "height": 109,
+        "confidence": 0.944
+      },
+      "clinical_notes": "Los Angeles Grade 4 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-03-14T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.9,
+        "brightness": 0.64,
+        "contrast": 0.73,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00022",
+      "filename": "endoscopy_00022.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT85496",
+        "age": 84,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-11-20T15:59:09.422823",
+      "bounding_box": {
+        "x": 579,
+        "y": 380,
+        "width": 112,
+        "height": 113,
+        "confidence": 0.882
+      },
+      "clinical_notes": "Forrest Class IIb ulcer.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-04-24T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.83,
+        "brightness": 0.88,
+        "contrast": 0.68,
+        "artifacts": "none"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00023",
+      "filename": "endoscopy_00023.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT31437",
+        "age": 27,
+        "gender": "Male",
+        "risk_factors": [
+          "family_history",
+          "NSAID_use",
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-02-27T15:59:09.422934",
+      "bounding_box": {
+        "x": 511,
+        "y": 148,
+        "width": 60,
+        "height": 45,
+        "confidence": 0.96
+      },
+      "clinical_notes": "Los Angeles Grade 2 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-01-03T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.76,
+        "brightness": 0.95,
+        "contrast": 0.68,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00024",
+      "filename": "endoscopy_00024.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT99202",
+        "age": 39,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-09-22T15:59:09.423051",
+      "bounding_box": {
+        "x": 133,
+        "y": 433,
+        "width": 48,
+        "height": 66,
+        "confidence": 0.915
+      },
+      "clinical_notes": "Los Angeles Grade 3 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-10-07T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.76,
+        "brightness": 0.9,
+        "contrast": 0.69,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00025",
+      "filename": "endoscopy_00025.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT40696",
+        "age": 49,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-10-17T15:59:09.423159",
+      "bounding_box": {
+        "x": 237,
+        "y": 366,
+        "width": 84,
+        "height": 112,
+        "confidence": 0.972
+      },
+      "clinical_notes": "Linear erosions with exudate.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2022-12-07T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.97,
+        "brightness": 0.85,
+        "contrast": 0.97,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00026",
+      "filename": "endoscopy_00026.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT17793",
+        "age": 29,
+        "gender": "Male",
+        "risk_factors": [
+          "H_pylori",
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-03-23T15:59:09.423267",
+      "bounding_box": {
+        "x": 234,
+        "y": 438,
+        "width": 74,
+        "height": 63,
+        "confidence": 0.911
+      },
+      "clinical_notes": "4mm polyp in antrum.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-11-10T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.64,
+        "contrast": 0.69,
+        "artifacts": "minimal"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00027",
+      "filename": "endoscopy_00027.jpg",
+      "pathology": "duodenal_ulcer",
+      "patient_info": {
+        "id": "PAT22702",
+        "age": 58,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-09-13T15:59:09.423487",
+      "bounding_box": {
+        "x": 184,
+        "y": 422,
+        "width": 74,
+        "height": 73,
+        "confidence": 0.85
+      },
+      "clinical_notes": "Ulcer with surrounding edema.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-03-23T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.94,
+        "contrast": 0.93,
+        "artifacts": "none"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00028",
+      "filename": "endoscopy_00028.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT83442",
+        "age": 25,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-08-14T15:59:09.423600",
+      "bounding_box": {
+        "x": 420,
+        "y": 222,
+        "width": 56,
+        "height": 73,
+        "confidence": 0.927
+      },
+      "clinical_notes": "Erythematous mucosa in distal esophagus.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-10-04T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Zoom",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.92,
+        "brightness": 0.88,
+        "contrast": 0.88,
+        "artifacts": "none"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00029",
+      "filename": "endoscopy_00029.jpg",
+      "pathology": "barretts_esophagus",
+      "patient_info": {
+        "id": "PAT48285",
+        "age": 20,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-06-20T15:59:09.423705",
+      "bounding_box": {
+        "x": 400,
+        "y": 453,
+        "width": 103,
+        "height": 75,
+        "confidence": 0.863
+      },
+      "clinical_notes": "Circumferential Barrett's segment.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-12-03T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.9,
+        "brightness": 0.84,
+        "contrast": 0.74,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00030",
+      "filename": "endoscopy_00030.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT62786",
+        "age": 37,
+        "gender": "Male",
+        "risk_factors": [
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-11-24T15:59:09.423813",
+      "bounding_box": {
+        "x": 681,
+        "y": 453,
+        "width": 97,
+        "height": 57,
+        "confidence": 0.968
+      },
+      "clinical_notes": "Hemorrhagic erosions.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-08-14T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.98,
+        "brightness": 0.94,
+        "contrast": 0.74,
+        "artifacts": "none"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00031",
+      "filename": "endoscopy_00031.jpg",
+      "pathology": "gastric_ulcer",
+      "patient_info": {
+        "id": "PAT40545",
+        "age": 32,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-10-16T15:59:09.423915",
+      "bounding_box": {
+        "x": 130,
+        "y": 362,
+        "width": 101,
+        "height": 136,
+        "confidence": 0.941
+      },
+      "clinical_notes": "Forrest Class Ia ulcer.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2022-09-13T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.74,
+        "brightness": 0.83,
+        "contrast": 0.97,
+        "artifacts": "none"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00032",
+      "filename": "endoscopy_00032.jpg",
+      "pathology": "early_gastric_cancer",
+      "patient_info": {
+        "id": "PAT37916",
+        "age": 58,
+        "gender": "Female",
+        "risk_factors": [
+          "family_history",
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-10-06T15:59:09.424025",
+      "bounding_box": {
+        "x": 630,
+        "y": 384,
+        "width": 155,
+        "height": 128,
+        "confidence": 0.971
+      },
+      "clinical_notes": "Depressed lesion with irregular margins.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-12-29T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Standard",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.75,
+        "brightness": 0.9,
+        "contrast": 0.74,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00033",
+      "filename": "endoscopy_00033.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT10570",
+        "age": 61,
+        "gender": "Female",
+        "risk_factors": [
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-11-21T15:59:09.424139",
+      "bounding_box": {
+        "x": 459,
+        "y": 144,
+        "width": 112,
+        "height": 88,
+        "confidence": 0.868
+      },
+      "clinical_notes": "Los Angeles Grade 1 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-11-09T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.9,
+        "brightness": 0.88,
+        "contrast": 0.86,
+        "artifacts": "minimal"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00034",
+      "filename": "endoscopy_00034.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT41200",
+        "age": 48,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-09-09T15:59:09.424251",
+      "bounding_box": null,
+      "clinical_notes": "Normal mucosal appearance throughout.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2023-08-04T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.83,
+        "brightness": 0.76,
+        "contrast": 0.72,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00035",
+      "filename": "endoscopy_00035.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT77950",
+        "age": 52,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-02-04T15:59:09.424343",
+      "bounding_box": {
+        "x": 629,
+        "y": 308,
+        "width": 88,
+        "height": 81,
+        "confidence": 0.957
+      },
+      "clinical_notes": "Pedunculated polyp.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-10-17T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.72,
+        "brightness": 0.75,
+        "contrast": 0.71,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00036",
+      "filename": "endoscopy_00036.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT74361",
+        "age": 21,
+        "gender": "Male",
+        "risk_factors": [
+          "family_history",
+          "smoking",
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-08-13T15:59:09.424450",
+      "bounding_box": {
+        "x": 225,
+        "y": 391,
+        "width": 58,
+        "height": 104,
+        "confidence": 0.913
+      },
+      "clinical_notes": "Los Angeles Grade 1 esophagitis.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2023-04-15T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.89,
+        "brightness": 0.9,
+        "contrast": 0.82,
+        "artifacts": "minimal"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00037",
+      "filename": "endoscopy_00037.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT40962",
+        "age": 49,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-07-20T15:59:09.424555",
+      "bounding_box": {
+        "x": 522,
+        "y": 381,
+        "width": 93,
+        "height": 43,
+        "confidence": 0.865
+      },
+      "clinical_notes": "Erythematous mucosa in distal esophagus.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-01-06T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.75,
+        "brightness": 0.87,
+        "contrast": 0.94,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00038",
+      "filename": "endoscopy_00038.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT68770",
+        "age": 73,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-04-26T15:59:09.424664",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-09-23T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.78,
+        "brightness": 0.65,
+        "contrast": 0.75,
+        "artifacts": "none"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00039",
+      "filename": "endoscopy_00039.jpg",
+      "pathology": "varices",
+      "patient_info": {
+        "id": "PAT20939",
+        "age": 41,
+        "gender": "Male",
+        "risk_factors": [
+          "NSAID_use",
+          "H_pylori"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-06-15T15:59:09.424768",
+      "bounding_box": {
+        "x": 233,
+        "y": 453,
+        "width": 107,
+        "height": 85,
+        "confidence": 0.86
+      },
+      "clinical_notes": "Variceal columns.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-02-22T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.92,
+        "brightness": 0.93,
+        "contrast": 0.76,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00040",
+      "filename": "endoscopy_00040.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT85640",
+        "age": 45,
+        "gender": "Male",
+        "risk_factors": [
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-06-20T15:59:09.424881",
+      "bounding_box": {
+        "x": 185,
+        "y": 487,
+        "width": 89,
+        "height": 107,
+        "confidence": 0.931
+      },
+      "clinical_notes": "Multiple small polyps.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-10-22T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.71,
+        "brightness": 0.74,
+        "contrast": 0.85,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00041",
+      "filename": "endoscopy_00041.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT85213",
+        "age": 76,
+        "gender": "Male",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-04-08T15:59:09.424986",
+      "bounding_box": {
+        "x": 500,
+        "y": 318,
+        "width": 62,
+        "height": 56,
+        "confidence": 0.887
+      },
+      "clinical_notes": "Multiple superficial erosions.",
+      "image_metadata": {
+        "procedure_type": "Screening EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-09-24T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Zoom",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.8,
+        "brightness": 0.93,
+        "contrast": 0.75,
+        "artifacts": "none"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00042",
+      "filename": "endoscopy_00042.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT83248",
+        "age": 43,
+        "gender": "Female",
+        "risk_factors": [
+          "smoking",
+          "alcohol",
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-06-04T15:59:09.425093",
+      "bounding_box": null,
+      "clinical_notes": "No abnormalities detected.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2022-09-01T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.83,
+        "brightness": 0.88,
+        "contrast": 0.82,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00043",
+      "filename": "endoscopy_00043.jpg",
+      "pathology": "erosions",
+      "patient_info": {
+        "id": "PAT34507",
+        "age": 81,
+        "gender": "Male",
+        "risk_factors": [
+          "H_pylori"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-09-12T15:59:09.425185",
+      "bounding_box": {
+        "x": 283,
+        "y": 251,
+        "width": 106,
+        "height": 99,
+        "confidence": 0.866
+      },
+      "clinical_notes": "Erosions in duodenum.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Fujifilm EG-760Z",
+        "procedure_date": "2023-08-01T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.84,
+        "brightness": 0.62,
+        "contrast": 0.86,
+        "artifacts": "moderate"
+      },
+      "validation_status": "consensus",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00044",
+      "filename": "endoscopy_00044.jpg",
+      "pathology": "esophagitis",
+      "patient_info": {
+        "id": "PAT24218",
+        "age": 69,
+        "gender": "Male",
+        "risk_factors": [
+          "NSAID_use"
+        ]
+      },
+      "annotator": {
+        "id": "EXP001",
+        "name": "Dr. Sarah Chen",
+        "experience_years": 15
+      },
+      "annotation_date": "2025-10-23T15:59:09.425298",
+      "bounding_box": {
+        "x": 275,
+        "y": 282,
+        "width": 61,
+        "height": 114,
+        "confidence": 0.85
+      },
+      "clinical_notes": "Erythematous mucosa in distal esophagus.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2023-11-14T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.76,
+        "brightness": 0.9,
+        "contrast": 0.91,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "moderate"
+    },
+    {
+      "id": "END_00045",
+      "filename": "endoscopy_00045.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT56132",
+        "age": 61,
+        "gender": "Male",
+        "risk_factors": [
+          "alcohol",
+          "GERD"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-10-29T15:59:09.425403",
+      "bounding_box": {
+        "x": 600,
+        "y": 443,
+        "width": 43,
+        "height": 41,
+        "confidence": 0.853
+      },
+      "clinical_notes": "23mm polyp in esophagus.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-03-04T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.91,
+        "brightness": 0.8,
+        "contrast": 0.89,
+        "artifacts": "moderate"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00046",
+      "filename": "endoscopy_00046.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT18911",
+        "age": 58,
+        "gender": "Female",
+        "risk_factors": [
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-10-17T15:59:09.425528",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Olympus GIF-HQ190",
+        "procedure_date": "2022-04-30T00:00:00",
+        "resolution": "1920x1080",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "BLI"
+      },
+      "quality_metrics": {
+        "focus": 0.87,
+        "brightness": 0.67,
+        "contrast": 0.66,
+        "artifacts": "none"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00047",
+      "filename": "endoscopy_00047.jpg",
+      "pathology": "normal",
+      "patient_info": {
+        "id": "PAT68489",
+        "age": 69,
+        "gender": "Female",
+        "risk_factors": [
+          "alcohol"
+        ]
+      },
+      "annotator": {
+        "id": "EXP004",
+        "name": "Dr. Emily Park",
+        "experience_years": 8
+      },
+      "annotation_date": "2025-11-04T15:59:09.425619",
+      "bounding_box": null,
+      "clinical_notes": "Healthy gastrointestinal mucosa.",
+      "image_metadata": {
+        "procedure_type": "Diagnostic EGD",
+        "scope_model": "Olympus GIF-H290",
+        "procedure_date": "2023-06-03T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.82,
+        "brightness": 0.62,
+        "contrast": 0.71,
+        "artifacts": "none"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "challenging"
+    },
+    {
+      "id": "END_00048",
+      "filename": "endoscopy_00048.jpg",
+      "pathology": "polyps",
+      "patient_info": {
+        "id": "PAT43111",
+        "age": 33,
+        "gender": "Female",
+        "risk_factors": []
+      },
+      "annotator": {
+        "id": "EXP002",
+        "name": "Dr. Michael Rodriguez",
+        "experience_years": 12
+      },
+      "annotation_date": "2025-06-25T15:59:09.425711",
+      "bounding_box": {
+        "x": 491,
+        "y": 308,
+        "width": 58,
+        "height": 68,
+        "confidence": 0.876
+      },
+      "clinical_notes": "11mm polyp in antrum.",
+      "image_metadata": {
+        "procedure_type": "Surveillance EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2023-10-13T00:00:00",
+        "resolution": "2560x1440",
+        "color_space": "RGB",
+        "compression": "PNG",
+        "magnification": "Narrow",
+        "lighting": "NBI"
+      },
+      "quality_metrics": {
+        "focus": 0.97,
+        "brightness": 0.83,
+        "contrast": 0.81,
+        "artifacts": "minimal"
+      },
+      "validation_status": "single_read",
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "END_00049",
+      "filename": "endoscopy_00049.jpg",
+      "pathology": "barretts_esophagus",
+      "patient_info": {
+        "id": "PAT84697",
+        "age": 50,
+        "gender": "Male",
+        "risk_factors": [
+          "family_history"
+        ]
+      },
+      "annotator": {
+        "id": "EXP003",
+        "name": "Dr. James Wilson",
+        "experience_years": 20
+      },
+      "annotation_date": "2025-10-21T15:59:09.425822",
+      "bounding_box": {
+        "x": 547,
+        "y": 342,
+        "width": 57,
+        "height": 119,
+        "confidence": 0.868
+      },
+      "clinical_notes": "Circumferential Barrett's segment.",
+      "image_metadata": {
+        "procedure_type": "Therapeutic EGD",
+        "scope_model": "Pentax EG29-i10",
+        "procedure_date": "2022-07-22T00:00:00",
+        "resolution": "1280x720",
+        "color_space": "RGB",
+        "compression": "JPEG",
+        "magnification": "Standard",
+        "lighting": "White Light"
+      },
+      "quality_metrics": {
+        "focus": 0.73,
+        "brightness": 0.76,
+        "contrast": 0.77,
+        "artifacts": "moderate"
+      },
+      "validation_status": "double_read",
+      "difficulty_level": "easy"
+    }
+  ],
+  "statistics": {
+    "total_images": 50,
+    "class_distribution": {
+      "normal": 11,
+      "esophagitis": 12,
+      "gastric_ulcer": 6,
+      "duodenal_ulcer": 2,
+      "barretts_esophagus": 3,
+      "early_gastric_cancer": 3,
+      "advanced_gastric_cancer": 0,
+      "polyps": 6,
+      "erosions": 6,
+      "varices": 1
+    }
+  }
+}

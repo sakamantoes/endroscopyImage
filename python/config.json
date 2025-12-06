@@ -1,0 +1,49 @@
+{
+  "project": {
+    "name": "Upper Endoscopy Deep Learning Analysis System",
+    "version": "1.0.0",
+    "description": "Automated analysis of upper endoscopy images using CNN"
+  },
+  "model": {
+    "architecture": "Convolutional Neural Network (CNN)",
+    "input_size": [224, 224, 3],
+    "num_classes": 10,
+    "training_epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "validation_split": 0.2
+  },
+  "dataset": {
+    "path": "./dataset/processed",
+    "annotations_file": "./dataset/annotations.json",
+    "raw_images_path": "./dataset/raw_images",
+    "train_split": 0.7,
+    "val_split": 0.15,
+    "test_split": 0.15,
+    "image_extensions": [".jpg", ".jpeg", ".png", ".bmp"]
+  },
+  "api": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": true,
+    "upload_folder": "./uploads",
+    "max_content_length": 16777216
+  },
+  "evaluation": {
+    "metrics": ["accuracy", "sensitivity", "specificity", "precision", "recall", "f1_score", "roc_auc"],
+    "threshold": 0.5,
+    "cross_validation_folds": 5
+  },
+  "classes": [
+    "normal",
+    "esophagitis",
+    "gastric_ulcer",
+    "duodenal_ulcer",
+    "barretts_esophagus",
+    "early_gastric_cancer",
+    "advanced_gastric_cancer",
+    "polyps",
+    "erosions",
+    "varices"
+  ]
+}
